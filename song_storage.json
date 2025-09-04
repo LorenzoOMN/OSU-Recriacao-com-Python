@@ -1,0 +1,104 @@
+[
+    {
+        "song_name": "Holy Smokes",
+        "song_artist": "Bohnes",
+        "song_icon": "\\HolySmokes.jpg",
+        "song_file": "\\HolySmokes.wav",
+        "song_color": "white",
+        "font_color": "black",
+        "width": 1920,
+        "height": 1080
+    },
+    {
+        "song_name": "Snake Eyes",
+        "song_artist": "Feint",
+        "song_icon": "\\Snake_Eyes.jpg",
+        "song_file": "\\Snake_Eyes.wav",
+        "song_color": "black",
+        "font_color": "red",
+        "width": 1920,
+        "height": 1080
+    },
+    {
+        "song_name": "Hasta Luego",
+        "song_artist": "CalVin",
+        "song_icon": "\\Hasta_Luego.jpg",
+        "song_file": "\\Hasta Luego.wav",
+        "song_color": "orange",
+        "font_color": "green",
+        "width": 1920,
+        "height": 1080
+    },
+    {
+        "song_name": "Thank God",
+        "song_artist": "Travis Scott",
+        "song_icon": "\\Thank God.jpeg",
+        "song_file": "\\Thank God.wav",
+        "song_color": [
+            0,
+            0,
+            0
+        ],
+        "font_color": [
+            13,
+            252,
+            221
+        ],
+        "width": 1920,
+        "height": 1080
+    },
+    {
+        "song_name": "30 sec",
+        "song_artist": "?",
+        "song_icon": "\\White Minimalistic Modern Coffee Food Menu (2).jpg",
+        "song_file": "\\30 sec.wav",
+        "song_color": [
+            0,
+            0,
+            0
+        ],
+        "font_color": [
+            210,
+            243,
+            252
+        ],
+        "width": 1920,
+        "height": 1080
+    },
+    {
+        "song_name": "Desolation 2",
+        "song_artist": "CreepyMane",
+        "song_icon": "\\Desolation 2.jpg",
+        "song_file": "\\SnapInsta.io - CREEPYMANE - Desolation 2 (128 kbps).wav",
+        "song_color": [
+            0,
+            0,
+            0
+        ],
+        "font_color": [
+            252,
+            55,
+            13
+        ],
+        "width": 1920,
+        "height": 1080
+    },
+    {
+        "song_name": "sdadsa",
+        "song_artist": "dsds",
+        "song_icon": "\\WhatsApp Image 2023-11-12 at 09.07.32_3e0bc7c3.jpg",
+        "song_file": "\\Hasta Luego.wav",
+        "song_color": [
+            0,
+            101,
+            103
+        ],
+        "font_color": [
+            72,
+            236,
+            237
+        ],
+        "width": 1920,
+        "height": 1080
+    }
+]
